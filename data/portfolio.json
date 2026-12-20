@@ -2,7 +2,7 @@
   {
     "image": "ecobliss-screenshot.png",
     "title": "Eco Bliss Bath – Tests automatisés",
-    "text": "Suite de tests end-to-end avec Cypress sur un site e-commerce (Angular + Symfony) : parcours fonctionnels (connexion, panier), endpoints API, smoke tests et sécurité XSS. 31 tests automatisés, 100% de réussite.",
+    "text": "Suite de tests end-to-end avec Cypress sur un site e-commerce (Angular + Symfony) : parcours fonctionnels (connexion, panier), endpoints API, smoke tests et sécurité XSS. Campagne du 23 novembre 2026 : 27 tests exécutés, 25 réussis et 2 en échec (anomalie de validation des quantités).",
     "link": "https://github.com/fredericmartinez-bit/Eco-Bliss-Bath-Tests"
   },
   {
